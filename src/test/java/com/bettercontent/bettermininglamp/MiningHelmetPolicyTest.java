@@ -11,7 +11,7 @@ class MiningHelmetPolicyTest {
         org.junit.jupiter.api.Assertions.assertFalse(MiningLampLightPolicy.registerIfAvailable(id -> false,
                 () -> { throw new AssertionError("absent provider was invoked"); }));
         org.junit.jupiter.api.Assertions.assertTrue(MiningLampLightPolicy.registerIfAvailable(id -> {
-            assertEquals("sodiumdynamiclights", id); return true;
+            assertEquals("sodium_dynamic_lights", id); return true;
         }, registrations::incrementAndGet));
         assertEquals(1, registrations.get());
     }

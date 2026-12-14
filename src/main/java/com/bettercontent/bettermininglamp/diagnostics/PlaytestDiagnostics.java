@@ -31,7 +31,7 @@ public final class PlaytestDiagnostics {
     @Mod.EventBusSubscriber(modid = "better_mining_lamp", bus = Mod.EventBusSubscriber.Bus.MOD)
     public static final class Startup {
         @SubscribeEvent public static void setup(FMLCommonSetupEvent event) {
-            LOG.status("common", version("better_mining_lamp"), source(), () -> PlaytestLog.fields("enabled", true, "curios_version", version("curios"), "sodiumdynamiclights_version", version("sodiumdynamiclights")));
+            LOG.status("common", version("better_mining_lamp"), source(), () -> PlaytestLog.fields("enabled", true, "curios_version", version("curios"), "sodium_dynamic_lights_version", version("sodium_dynamic_lights")));
         }
     }
     @Mod.EventBusSubscriber(modid = "better_mining_lamp", value = Dist.CLIENT)

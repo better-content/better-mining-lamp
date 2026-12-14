@@ -31,8 +31,8 @@ ordering="AFTER"
 side="BOTH"
 
 [[dependencies.${mod_id}]]
-modId="sodiumdynamiclights"
+modId="sodium_dynamic_lights"
 mandatory=false
-versionRange="[1.0.9,)"
+versionRange="[2.0.0,3)"
 ordering="AFTER"
 side="CLIENT"

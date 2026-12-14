@@ -2,8 +2,8 @@ package com.bettercontent.bettermininglamp.client;
 
 import com.bettercontent.bettermininglamp.MiningHelmetItem;
 import com.bettercontent.bettermininglamp.diagnostics.PlaytestDiagnostics;
-import dev.lambdaurora.lambdynlights.api.DynamicLightHandler;
-import dev.lambdaurora.lambdynlights.api.DynamicLightHandlers;
+import toni.sodiumdynamiclights.api.DynamicLightHandler;
+import toni.sodiumdynamiclights.api.DynamicLightHandlers;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.player.Player;
 

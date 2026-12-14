@@ -8,7 +8,7 @@ public final class MiningLampLightPolicy {
     private MiningLampLightPolicy() {}
 
     public static boolean registerIfAvailable(Predicate<String> loaded, Runnable registration) {
-        if (!loaded.test("sodiumdynamiclights")) return false;
+        if (!loaded.test("sodium_dynamic_lights")) return false;
         registration.run();
         return true;
     }

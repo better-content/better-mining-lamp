@@ -48,7 +48,7 @@ repositories {
 dependencies {
     minecraft("net.minecraftforge:forge:${property("minecraft_version")}-${property("forge_version")}")
     implementation(fg.deobf("curse.maven:curios-api-309927:6418456"))
-    compileOnly(fg.deobf("curse.maven:sodiumdynamiclights-551736:6044481"))
+    compileOnly(fg.deobf("curse.maven:sodiumdynamiclights-551736:10148784"))
     testImplementation("org.junit.jupiter:junit-jupiter:5.10.2")
 }
 
